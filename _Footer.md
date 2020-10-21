@@ -1,6 +1,6 @@
 ### **注：以下节点均来源于网络收录，安全性未知（[点击获取安全免费vpn，蜗牛云](http://www.wn666.tk/)）**
 
-**（以下节点每3天更新一次）**
+**更新于2020/10/21（以下节点每3天更新一次）**
 
 ***
 
@@ -17,3 +17,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIue+juWbvTHvvJpmcmVlLXNzci54eXoiLA0KICAi
 * ssr节点-美国：
 
 ssr://OTEuMjIwLjIwMy4xNDk6ODc1MjpvcmlnaW46cmM0OnBsYWluOmJHNWpiaTV2Y21jZ09HaHkvP29iZnNwYXJhbT0mcmVtYXJrcz01clNiNXAySjU1LTJRZyZncm91cD1URzVqYmk1dmNtYw
+
+
+***
+
